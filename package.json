@@ -1,0 +1,21 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "This browser extension adds a \"Bulk Unsubscribe\" button to the Gmail interface, allowing you to unsubscribe from multiple mailing lists at once. It is compatible with Chrome, Firefox, Safari, and other Chromium-based browsers.",
+  "main": "background.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nathandarma/Unsubscribe.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nathandarma/Unsubscribe/issues"
+  },
+  "homepage": "https://github.com/nathandarma/Unsubscribe#readme"
+}

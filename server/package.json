@@ -1,0 +1,15 @@
+{
+  "name": "unsubscribe-server",
+  "version": "1.0.0",
+  "description": "OAuth2 server for the Gmail Bulk Unsubscriber extension.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1"
+  },
+  "author": "",
+  "license": "ISC"
+}
